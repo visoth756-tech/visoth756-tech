@@ -1,16 +1,33 @@
-## Hi there 👋
+# About me 👋
 
-<!--
-**visoth756-tech/visoth756-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student interested in Web Development and Software Development.
 
-Here are some ideas to get you started:
+I enjoy building web applications and developing secure, reliable backend systems. I have experience working with RESTful APIs, database management, authentication, authorization, and server-side development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+**Frontend**
+- HTML5, CSS3, JavaScript
+- React.js
+- Bootstrap, Tailwind CSS
+
+**Backend**
+- Node.js, Express.js
+- Python, Flask
+- Java, Spring Boot
+
+**Database**
+- MySQL
+- MongoDB
+- SQLite
+- Oracle
+
+### 💻 What I Build
+
+- RESTful API development
+- Authentication and authorization systems
+- E-commerce web applications
+- Task management applications
+- Database design and integration
+- API documentation and testing
+- Full-stack web applications
